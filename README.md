@@ -12,7 +12,7 @@ AI Intern Assessment submission. A Next.js app that lets you upload a receipt im
 
 ## Live demo
 
-[https://YOUR-DEPLOYMENT-URL.vercel.app](https://YOUR-DEPLOYMENT-URL.vercel.app)
+[https://receipt-auto-fill.vercel.app/](https://receipt-auto-fill.vercel.app/)
 
 ## Tech stack
 
@@ -22,7 +22,7 @@ AI Intern Assessment submission. A Next.js app that lets you upload a receipt im
 
 ## Model & prompt
 
-**Model:** `gemini-1.5-flash` (free tier on Google AI Studio)
+openrouter/auto (OpenRouter free router — auto-selects best available free vision model)
 
 The receipt image is sent as a base64-encoded vision input alongside this prompt:
 
